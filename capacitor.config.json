@@ -1,0 +1,8 @@
+{
+  "appId": "com.example.vegetablereceipt",
+  "appName": "vegetable-receipt-system",
+  "webDir": ".",
+  "server": {
+    "androidScheme": "https"
+  }
+}

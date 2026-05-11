@@ -1,0 +1,31 @@
+{
+    "name": "vegetable-receipt-system",
+    "version": "2.0.0",
+    "description": "生鲜蔬菜小票打印系统",
+    "main": "index.html",
+    "scripts": {
+        "start": "python3 -m http.server 8080",
+        "build": "mkdir -p dist && cp -r index.html manifest.json icons/ js/ service-worker.js dist/",
+        "capacitor:init": "npx cap init",
+        "capacitor:add:android": "npx cap add android",
+        "capacitor:add:ios": "npx cap add ios",
+        "capacitor:sync": "npx cap sync",
+        "capacitor:open:android": "npx cap open android",
+        "capacitor:open:ios": "npx cap open ios"
+    },
+    "keywords": ["receipt", "print", "vegetable", "sales", "pos"],
+    "author": "Vegetable Receipt Team",
+    "license": "MIT",
+    "dependencies": {
+        "@capacitor/android": "^5.7.0",
+        "@capacitor/app": "^5.0.6",
+        "@capacitor/core": "^5.7.0",
+        "@capacitor/ios": "^5.7.0",
+        "@capacitor/network": "^5.0.6",
+        "@capacitor/preferences": "^5.0.6",
+        "@capacitor/splash-screen": "^5.0.6"
+    },
+    "devDependencies": {
+        "@capacitor/cli": "^5.7.0"
+    }
+}
